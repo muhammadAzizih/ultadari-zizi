@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="background-overlay"></div>
+    
+    <header>
+        <div class="container hero">
+            <h1 class="glow-text">Happy Birthday!</h1>
+            <p class="subtitle">Hari yang spesial untuk seseorang yang luar biasa.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Message Card -->
+        <section class="message-card glass">
+            <div class="message-content">
+                <h2>Selamat Ulang Tahun!</h2>
+                <p>Semoga di umur yang baru ini kamu selalu diberikan kesehatan, kebahagiaan, dan segala keinginanmu tercapai! 🎉</p>
+                <div class="signature">
+                    <p>Dari: <span class="highlight">Azizi kawan lama hhhhh</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Photo Gallery -->
+        <section class="gallery">
+            <div class="photo-frame polaroid" id="photo1-frame">
+                <img src="photo1.jpg" alt="Memory 1" onerror="this.src='/api/placeholder/400/500?text=Foto+1+Belum+Ada'">
+                <div class="caption">Momen Indah ✨</div>
+            </div>
+            <div class="photo-frame polaroid" id="photo2-frame">
+                <img src="photo2.jpg" alt="Memory 2" onerror="this.src='/api/placeholder/400/500?text=Foto+2+Belum+Ada'">
+                <div class="caption">Selalu Bersama 🤜🤛</div>
+            </div>
+        </section>
+
+        <!-- Music Control -->
+        <section class="music-section">
+            <button id="musicToggle" class="btn-music">
+                <span id="musicIcon">🎵</span> <span id="musicText">Putar Lagu</span>
+            </button>
+            <audio id="birthdaySong" loop>
+                <source src="song.mpeg" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Made with ❤️ for your special day</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
